@@ -3,7 +3,6 @@ dependencies:
   - fontconfig
   - gcc_linux-64
   - pkg-config
-  - gsl =2.7
   - cmake
   - samtools=1.17
   - varlociraptor=8.4.7

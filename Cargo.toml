@@ -10,7 +10,6 @@ license = "MIT"
 bio-types = ">=0.9"
 rust-htslib = "0.50.0"
 log = "0.4.27"
-GSL = "6.0"
 itertools = "0.10"
 itertools-num = "0.1"
 ordered-float = { version = "5.0", features = ["serde"] }
