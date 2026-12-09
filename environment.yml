@@ -1,6 +1,5 @@
 dependencies:
   - coincbc
-  - fontconfig
   - gcc_linux-64
   - pkg-config
   - cmake
